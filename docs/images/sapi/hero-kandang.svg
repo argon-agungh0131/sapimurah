@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Ilustrasi Kandang Sapi Qurban Sapi Murah</title>
+  <desc id="hero-desc">Dua ekor sapi qurban jenis Limousin dan Peranakan Ongole berdiri di padang rumput kandang pagi hari dengan pagar kayu.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6EFE2"/>
+      <stop offset="58%" stop-color="#ECE3D0"/>
+      <stop offset="100%" stop-color="#DFE5D5"/>
+    </linearGradient>
+    <linearGradient id="pasture" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3E6B48"/>
+      <stop offset="100%" stop-color="#1E422B"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5B805F"/>
+      <stop offset="100%" stop-color="#335A3D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky & distant hills -->
+  <rect width="960" height="640" fill="url(#sky)"/>
+  <circle cx="770" cy="135" r="56" fill="#E8B86D" opacity="0.55"/>
+  <path d="M0 365 Q210 295 450 345 T960 325 L960 440 L0 440 Z" fill="url(#hill)" opacity="0.5"/>
+  <path d="M0 395 Q290 345 580 385 T960 365 L960 460 L0 460 Z" fill="#466E4E" opacity="0.72"/>
+
+  <!-- Pasture ground -->
+  <rect x="0" y="405" width="960" height="235" fill="url(#pasture)"/>
+  <path d="M0 420 Q480 400 960 424 L960 446 Q480 422 0 442 Z" fill="#4C7A54" opacity="0.5"/>
+
+  <!-- Wooden ranch fence -->
+  <g fill="#7A5230" stroke="#5A3A1E" stroke-width="2">
+    <rect x="0" y="346" width="960" height="12" rx="2"/>
+    <rect x="0" y="384" width="960" height="11" rx="2"/>
+    <rect x="65" y="315" width="18" height="110" rx="3"/>
+    <rect x="245" y="315" width="18" height="110" rx="3"/>
+    <rect x="435" y="315" width="18" height="110" rx="3"/>
+    <rect x="625" y="315" width="18" height="110" rx="3"/>
+    <rect x="815" y="315" width="18" height="110" rx="3"/>
+  </g>
+
+  <!-- Background White Peranakan Ongole (PO) Bull -->
+  <g transform="translate(500, 215)">
+    <ellipse cx="165" cy="250" rx="140" ry="18" fill="#132B1C" opacity="0.35"/>
+    <!-- Legs -->
+    <path d="M88 165 L82 246 L98 246 L106 168 Z" fill="#DDD7CC"/>
+    <path d="M122 165 L118 242 L134 242 L138 166 Z" fill="#CBC4B7"/>
+    <path d="M225 162 L223 246 L240 246 L246 165 Z" fill="#DDD7CC"/>
+    <path d="M254 162 L254 242 L270 242 L272 165 Z" fill="#CBC4B7"/>
+    <!-- Tail -->
+    <path d="M282 108 Q304 140 296 202" fill="none" stroke="#CCC5B8" stroke-width="7" stroke-linecap="round"/>
+    <ellipse cx="295" cy="208" rx="6" ry="11" fill="#46423D"/>
+    <!-- Body & Zebu Hump -->
+    <path d="M74 112 C80 65, 118 46, 146 46 C168 46, 178 68, 198 76 C235 80, 275 84, 286 108 C295 130, 286 168, 255 174 C210 180, 145 182, 102 174 C76 168, 66 142, 74 112 Z" fill="#EFECE4"/>
+    <!-- Dewlap -->
+    <path d="M68 122 C66 155, 84 185, 108 186 C100 165, 96 142, 92 126 Z" fill="#DFD9CC"/>
+    <!-- Head & Ears -->
+    <path d="M36 96 C40 76, 62 72, 82 86 C94 94, 92 124, 72 132 C54 138, 34 122, 36 96 Z" fill="#EAE6DC"/>
+    <path d="M56 76 C45 64, 38 66, 36 74" fill="none" stroke="#5E564C" stroke-width="6" stroke-linecap="round"/>
+    <path d="M76 88 C92 84, 105 96, 98 110 C86 112, 78 102, 76 88 Z" fill="#D5CEC0"/>
+    <!-- Eye & muzzle -->
+    <circle cx="52" cy="96" r="3.5" fill="#1C241E"/>
+    <ellipse cx="42" cy="119" rx="10" ry="7" fill="#3D3834"/>
+    <!-- Hooves -->
+    <rect x="81" y="238" width="18" height="9" rx="2" fill="#3D3834"/>
+    <rect x="117" y="234" width="18" height="9" rx="2" fill="#3D3834"/>
+    <rect x="222" y="238" width="19" height="9" rx="2" fill="#3D3834"/>
+    <rect x="253" y="234" width="18" height="9" rx="2" fill="#3D3834"/>
+  </g>
+
+  <!-- Foreground Muscular Limousin Bull -->
+  <g transform="translate(115, 195)">
+    <ellipse cx="220" cy="322" rx="185" ry="24" fill="#0F2417" opacity="0.45"/>
+    <!-- Back legs -->
+    <path d="M312 195 L322 315 L344 315 L348 202 Z" fill="#7D3219"/>
+    <path d="M278 198 L286 308 L306 308 L308 202 Z" fill="#632612"/>
+    <!-- Front legs -->
+    <path d="M128 204 L120 315 L142 315 L154 206 Z" fill="#8C3A1E"/>
+    <path d="M168 206 L166 308 L186 308 L192 204 Z" fill="#6E2B15"/>
+    <!-- Tail -->
+    <path d="M372 118 Q404 166 394 258" fill="none" stroke="#6E2B15" stroke-width="9" stroke-linecap="round"/>
+    <ellipse cx="394" cy="264" rx="8" ry="15" fill="#3E190C"/>
+    <!-- Body -->
+    <path d="M98 118 C110 74, 165 64, 224 68 C295 72, 355 76, 376 112 C390 140, 382 205, 344 218 C290 228, 175 228, 120 212 C92 202, 84 156, 98 118 Z" fill="#9E4222"/>
+    <!-- Shoulder & thigh muscle shading -->
+    <path d="M108 118 C128 96, 175 94, 198 122 C206 155, 185 198, 134 204 C106 196, 98 152, 108 118 Z" fill="#B5502B" opacity="0.68"/>
+    <path d="M292 102 C338 98, 368 116, 372 152 C368 192, 340 212, 304 208 C288 182, 282 132, 292 102 Z" fill="#873519" opacity="0.58"/>
+    <!-- Neck & Head -->
+    <path d="M52 106 C60 80, 94 78, 120 96 C132 114, 128 148, 100 156 C74 162, 46 138, 52 106 Z" fill="#AB4A27"/>
+    <!-- Horns -->
+    <path d="M68 86 C56 72, 44 74, 42 84" fill="none" stroke="#E5D8B8" stroke-width="7" stroke-linecap="round"/>
+    <path d="M94 84 C104 72, 114 76, 114 86" fill="none" stroke="#E5D8B8" stroke-width="6" stroke-linecap="round"/>
+    <!-- Ear with SM tag -->
+    <path d="M106 100 C124 94, 142 106, 134 122 C118 124, 108 114, 106 100 Z" fill="#85351A"/>
+    <rect x="119" y="109" width="12" height="15" rx="2" fill="#F59E0B" stroke="#78350F" stroke-width="1.5"/>
+    <!-- Eye & pale Limousin muzzle -->
+    <circle cx="72" cy="108" r="4.5" fill="#1C241E"/>
+    <ellipse cx="59" cy="136" rx="14" ry="10" fill="#D9A88F"/>
+    <circle cx="54" cy="135" r="2.2" fill="#5A281A"/>
+    <circle cx="64" cy="135" r="2.2" fill="#5A281A"/>
+    <!-- Hooves -->
+    <rect x="118" y="308" width="25" height="11" rx="3" fill="#2A1D17"/>
+    <rect x="164" y="302" width="24" height="11" rx="3" fill="#2A1D17"/>
+    <rect x="284" y="302" width="24" height="11" rx="3" fill="#2A1D17"/>
+    <rect x="320" y="308" width="25" height="11" rx="3" fill="#2A1D17"/>
+  </g>
+</svg>

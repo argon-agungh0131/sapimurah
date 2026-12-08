@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Ilustrasi Sapi Peranakan Ongole Qurban">
+  <defs>
+    <linearGradient id="bg-po" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F3ECE0"/>
+      <stop offset="68%" stop-color="#E7DEC9"/>
+      <stop offset="100%" stop-color="#C8D3BC"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg-po)"/>
+  <rect y="330" width="640" height="150" fill="#416947"/>
+  <rect y="280" width="640" height="9" fill="#8B633C" opacity="0.45"/>
+  <rect y="308" width="640" height="9" fill="#8B633C" opacity="0.45"/>
+  <ellipse cx="330" cy="404" rx="175" ry="20" fill="#1C3522" opacity="0.4"/>
+  <!-- Legs -->
+  <path d="M405 268 L410 398 L430 398 L434 272 Z" fill="#EAE6DC"/>
+  <path d="M374 268 L378 390 L398 390 L402 272 Z" fill="#D4CEC2"/>
+  <path d="M216 270 L210 398 L230 398 L238 272 Z" fill="#EAE6DC"/>
+  <path d="M252 270 L248 390 L268 390 L272 272 Z" fill="#D4CEC2"/>
+  <!-- Tail -->
+  <path d="M460 190 Q488 242 478 338" fill="none" stroke="#D5CFC2" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="478" cy="344" rx="7" ry="13" fill="#3D3834"/>
+  <!-- White PO body with prominent Zebu hump -->
+  <path d="M188 188 C196 132, 238 106, 272 106 C298 106, 308 134, 330 144 C382 148, 444 152, 464 186 C476 216, 466 272, 428 282 C372 292, 266 292, 214 278 C184 268, 178 224, 188 188 Z" fill="#F2EFE8"/>
+  <!-- Prominent dewlap -->
+  <path d="M174 196 C172 246, 198 286, 228 286 C216 254, 210 220, 204 198 Z" fill="#DFD9CC"/>
+  <!-- Head & horns -->
+  <path d="M138 172 C146 144, 178 140, 200 160 C212 178, 206 214, 180 222 C154 228, 132 204, 138 172 Z" fill="#ECE8DF"/>
+  <path d="M162 148 C150 132, 138 134, 136 144" fill="none" stroke="#5A5248" stroke-width="6" stroke-linecap="round"/>
+  <path d="M188 164 C208 158, 224 176, 216 196 C198 198, 188 182, 188 164 Z" fill="#D5CEC0"/>
+  <circle cx="158" cy="172" r="4.2" fill="#1C241E"/>
+  <ellipse cx="145" cy="202" rx="13" ry="9" fill="#3D3834"/>
+  <!-- Hooves -->
+  <rect x="208" y="392" width="24" height="10" rx="2" fill="#3D3834"/>
+  <rect x="247" y="384" width="22" height="10" rx="2" fill="#3D3834"/>
+  <rect x="377" y="384" width="22" height="10" rx="2" fill="#3D3834"/>
+  <rect x="408" y="392" width="24" height="10" rx="2" fill="#3D3834"/>
+</svg>

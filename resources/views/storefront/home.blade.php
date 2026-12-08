@@ -80,47 +80,6 @@
         </div>
     </section>
 
-    <!-- Order Receipt Summary (hidden until order submitted, or visible via session flash) -->
-    @php
-        $flashReceipt = session('order_receipt');
-    @endphp
-    <section id="receipt-container" class="{{ $flashReceipt ? '' : 'hidden' }} max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mb-10" aria-live="polite">
-        <div class="rounded-xl p-5 sm:p-6 border" style="background-color: var(--success-bg); border-color: var(--success-border); color: var(--ink);">
-            <div class="flex flex-wrap items-center justify-between gap-3 border-b pb-3 mb-4" style="border-color: var(--success-border);">
-                <div>
-                    <p class="text-xs font-bold uppercase tracking-wider" style="color: var(--success);">Ringkasan Pesanan Siap Dikirim</p>
-                    <h2 class="font-display font-bold text-2xl">
-                        Kode Referensi: <span data-receipt-ref>{{ $flashReceipt['reference'] ?? '' }}</span>
-                    </h2>
-                </div>
-                <a data-receipt-wa href="{{ $flashReceipt['whatsapp_url'] ?? '#' }}" target="_blank" rel="noopener noreferrer" class="btn-primary px-4 py-2.5 rounded font-semibold text-sm tap-target inline-flex items-center">
-                    Kirim ke WhatsApp Admin
-                </a>
-            </div>
-            <p class="text-sm mb-3" style="color: var(--ink-muted);" data-receipt-meta>
-                @if ($flashReceipt)
-                    {{ $flashReceipt['customer_name'] }} ({{ $flashReceipt['customer_phone'] }}) | {{ $flashReceipt['delivery_slot'] }} | {{ $flashReceipt['delivery_zone'] }}
-                @endif
-            </p>
-            <ul class="space-y-1 mb-3" data-receipt-items>
-                @if ($flashReceipt)
-                    @foreach ($flashReceipt['items'] as $item)
-                        <li class="flex justify-between gap-2 text-sm py-1 border-b" style="border-color: var(--border);">
-                            <span>{{ $item['name'] }} ({{ $item['weight_range'] }}) x {{ $item['qty'] }}</span>
-                            <span class="tabular-nums font-semibold">Rp {{ number_format($item['line_total'], 0, ',', '.') }}</span>
-                        </li>
-                    @endforeach
-                @endif
-            </ul>
-            <div class="flex justify-between items-center text-base font-bold pt-1">
-                <span>Estimasi Total</span>
-                <span class="tabular-nums" style="color: var(--accent);" data-receipt-total>
-                    Rp {{ isset($flashReceipt['grand_total']) ? number_format($flashReceipt['grand_total'], 0, ',', '.') : '0' }}
-                </span>
-            </div>
-        </div>
-    </section>
-
     <!-- Catalog Section -->
     <section id="katalog" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12 border-t" style="border-color: var(--border);">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">

@@ -27,6 +27,92 @@ function getZoneMap() {
     }
 }
 
+function getStoreWhatsApp() {
+    const raw = document.getElementById('qurban-store-data')?.textContent;
+    if (!raw) return '6281200000000';
+    try {
+        return JSON.parse(raw)?.whatsapp || '6281200000000';
+    } catch {
+        return '6281200000000';
+    }
+}
+
+function buildStaticReceipt(payload, catalogMap, zoneMap) {
+    const name = String(payload.customer_name || '').trim();
+    const phone = String(payload.customer_phone || '').trim();
+    const zoneName = String(payload.delivery_zone || '').trim();
+    const slot = String(payload.delivery_slot || '').trim();
+    const address = String(payload.delivery_address || '').trim();
+    const shahibul = String(payload.shahibul_names || '').trim();
+
+    if (name.length < 3) {
+        throw new Error('Nama pemesan minimal 3 karakter.');
+    }
+    if (!/^[0-9+\-\s]{9,18}$/.test(phone)) {
+        throw new Error('Format nomor WhatsApp tidak valid (gunakan 9 sampai 18 digit angka).');
+    }
+    if (address.length < 10) {
+        throw new Error('Alamat pengiriman minimal 10 karakter agar armada mudah menemukan lokasi.');
+    }
+
+    const lineItems = [];
+    let subtotal = 0;
+    for (const item of payload.items || []) {
+        const cow = catalogMap[item.id];
+        if (!cow) continue;
+        const qty = Math.max(1, Math.min(20, Number(item.qty || 1)));
+        const lineTotal = cow.price * qty;
+        subtotal += lineTotal;
+        lineItems.push({
+            id: cow.id,
+            name: cow.name,
+            weight_range: `${cow.weight_min}-${cow.weight_max} kg`,
+            unit_price: cow.price,
+            qty,
+            line_total: lineTotal,
+        });
+    }
+
+    if (lineItems.length === 0) {
+        throw new Error('Item sapi yang dipilih tidak ditemukan di katalog.');
+    }
+
+    const shippingFee = zoneMap[zoneName]?.fee || 0;
+    const grandTotal = subtotal + shippingFee;
+    const randomCode = Math.random().toString(36).slice(2, 7).toUpperCase();
+    const reference = `SM-${new Date().getFullYear()}-${randomCode}`;
+
+    const lines = [
+        `Assalamualaikum admin Sapi Murah, saya ingin konfirmasi pemesanan qurban (${reference}):`,
+        `Pemesan: ${name} (${phone})`,
+        `Jadwal antar: ${slot} - ${zoneName}`,
+        `Alamat: ${address}`,
+        '',
+        'Daftar Sapi:',
+        ...lineItems.map((i) => `- ${i.name} (${i.weight_range}) x${i.qty} = ${formatRupiah(i.line_total)}`),
+    ];
+    if (shahibul) {
+        lines.push('', `Atas nama shahibul qurban: ${shahibul}`);
+    }
+    lines.push('', `Estimasi Total: ${formatRupiah(grandTotal)}`);
+
+    const waNumber = getStoreWhatsApp();
+    return {
+        reference,
+        customer_name: name,
+        customer_phone: phone,
+        delivery_zone: zoneName,
+        delivery_slot: slot,
+        delivery_address: address,
+        shahibul_names: shahibul,
+        items: lineItems,
+        subtotal,
+        shipping_fee: shippingFee,
+        grand_total: grandTotal,
+        whatsapp_url: `https://wa.me/${waNumber}?text=${encodeURIComponent(lines.join('\n'))}`,
+    };
+}
+
 function readCart() {
     try {
         const saved = localStorage.getItem(CART_KEY);
@@ -487,24 +573,30 @@ function initCartAndCheckout(catalogMap, zoneMap) {
             }
 
             try {
-                const csrf = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content') || '';
-                const response = await fetch(checkoutForm.action, {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json',
-                        Accept: 'application/json',
-                        'X-CSRF-TOKEN': csrf,
-                    },
-                    body: JSON.stringify(payload),
-                });
+                let receiptData;
+                if (document.documentElement.dataset.staticExport === 'true') {
+                    receiptData = buildStaticReceipt(payload, catalogMap, zoneMap);
+                } else {
+                    const csrf = document.querySelector('meta[name="csrf-token"]')?.getAttribute('content') || '';
+                    const response = await fetch(checkoutForm.action, {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            Accept: 'application/json',
+                            'X-CSRF-TOKEN': csrf,
+                        },
+                        body: JSON.stringify(payload),
+                    });
 
-                const data = await response.json();
-                if (!response.ok) {
-                    const firstError = data.errors ? Object.values(data.errors).flat()[0] : data.message;
-                    throw new Error(firstError || 'Data pesanan belum lengkap. Periksa kembali kolom formulir.');
+                    const data = await response.json();
+                    if (!response.ok) {
+                        const firstError = data.errors ? Object.values(data.errors).flat()[0] : data.message;
+                        throw new Error(firstError || 'Data pesanan belum lengkap. Periksa kembali kolom formulir.');
+                    }
+                    receiptData = data.receipt;
                 }
 
-                renderReceipt(receiptModal, data.receipt);
+                renderReceipt(receiptModal, receiptData);
                 writeCart([]);
                 renderCart();
                 closeDrawer();

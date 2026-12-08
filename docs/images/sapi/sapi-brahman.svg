@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Ilustrasi Sapi Brahman Qurban">
+  <defs>
+    <linearGradient id="bg-brah" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F3ECE0"/>
+      <stop offset="68%" stop-color="#E7DEC9"/>
+      <stop offset="100%" stop-color="#C8D3BC"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg-brah)"/>
+  <rect y="330" width="640" height="150" fill="#416947"/>
+  <rect y="280" width="640" height="9" fill="#8B633C" opacity="0.45"/>
+  <rect y="308" width="640" height="9" fill="#8B633C" opacity="0.45"/>
+  <ellipse cx="330" cy="404" rx="182" ry="21" fill="#1C3522" opacity="0.4"/>
+  <!-- Legs -->
+  <path d="M408 266 L416 396 L438 396 L442 272 Z" fill="#9FA6A2"/>
+  <path d="M374 268 L380 388 L400 388 L404 272 Z" fill="#858C88"/>
+  <path d="M214 270 L208 396 L230 396 L238 272 Z" fill="#9FA6A2"/>
+  <path d="M252 272 L248 388 L268 388 L272 272 Z" fill="#858C88"/>
+  <!-- Tail -->
+  <path d="M466 186 Q494 238 484 336" fill="none" stroke="#858C88" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="484" cy="342" rx="7" ry="13" fill="#2E3230"/>
+  <!-- Silver-grey Brahman body with massive hump & dewlap -->
+  <path d="M184 184 C194 124, 240 94, 276 96 C306 98, 314 130, 336 140 C392 144, 452 150, 470 184 C484 216, 474 274, 434 286 C378 296, 264 296, 212 280 C180 270, 174 222, 184 184 Z" fill="#B5BCB8"/>
+  <path d="M200 162 C226 124, 266 112, 294 126 C296 154, 286 184, 246 192 C214 188, 198 176, 200 162 Z" fill="#919894" opacity="0.55"/>
+  <!-- Deep folded dewlap -->
+  <path d="M168 194 C166 250, 196 292, 230 290 C216 256, 210 220, 204 196 Z" fill="#979E9A"/>
+  <!-- Head & long pendulous Brahman ear -->
+  <path d="M134 170 C142 142, 176 138, 200 158 C212 176, 206 212, 180 222 C152 228, 128 202, 134 170 Z" fill="#AEB5B1"/>
+  <path d="M184 162 C210 154, 232 184, 216 226 C202 226, 188 196, 184 162 Z" fill="#8C938F"/>
+  <circle cx="154" cy="172" r="4.2" fill="#1C241E"/>
+  <ellipse cx="142" cy="202" rx="13" ry="9" fill="#363B38"/>
+  <!-- Hooves -->
+  <rect x="206" y="390" width="25" height="10" rx="2" fill="#2E3230"/>
+  <rect x="247" y="382" width="22" height="10" rx="2" fill="#2E3230"/>
+  <rect x="379" y="382" width="22" height="10" rx="2" fill="#2E3230"/>
+  <rect x="414" y="390" width="25" height="10" rx="2" fill="#2E3230"/>
+</svg>

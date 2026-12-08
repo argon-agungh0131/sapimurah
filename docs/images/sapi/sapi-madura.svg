@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Ilustrasi Sapi Madura Qurban">
+  <defs>
+    <linearGradient id="bg-mad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F3ECE0"/>
+      <stop offset="68%" stop-color="#E7DEC9"/>
+      <stop offset="100%" stop-color="#C8D3BC"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg-mad)"/>
+  <rect y="330" width="640" height="150" fill="#416947"/>
+  <rect y="280" width="640" height="9" fill="#8B633C" opacity="0.45"/>
+  <rect y="308" width="640" height="9" fill="#8B633C" opacity="0.45"/>
+  <ellipse cx="326" cy="400" rx="168" ry="19" fill="#1C3522" opacity="0.4"/>
+  <!-- Legs -->
+  <path d="M402 266 L408 392 L428 392 L432 270 Z" fill="#9E3B20"/>
+  <path d="M370 268 L374 385 L392 385 L396 270 Z" fill="#7D2D17"/>
+  <path d="M218 268 L214 392 L234 392 L240 270 Z" fill="#9E3B20"/>
+  <path d="M254 270 L252 385 L270 385 L274 270 Z" fill="#7D2D17"/>
+  <!-- Tail -->
+  <path d="M456 192 Q482 242 472 332" fill="none" stroke="#7D2D17" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="472" cy="338" rx="7" ry="12" fill="#3B160B"/>
+  <!-- Brick-red Madura body with slight hump -->
+  <path d="M190 192 C198 148, 240 132, 272 134 C294 136, 308 148, 336 148 C392 148, 438 156, 458 190 C470 216, 462 270, 426 282 C370 292, 260 290, 210 276 C184 266, 178 224, 190 192 Z" fill="#B64928"/>
+  <!-- Subtle pale belly -->
+  <path d="M224 268 C275 282, 365 282, 416 268 C396 286, 266 290, 224 268 Z" fill="#D58665" opacity="0.65"/>
+  <!-- Head & horns -->
+  <path d="M144 178 C152 152, 186 150, 208 168 C218 184, 212 218, 188 226 C162 232, 138 206, 144 178 Z" fill="#C2512E"/>
+  <path d="M164 156 C152 138, 142 134, 136 142" fill="none" stroke="#E5D8B8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M192 156 C204 138, 214 136, 220 144" fill="none" stroke="#E5D8B8" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M194 170 C212 164, 226 178, 218 192 C202 194, 194 182, 194 170 Z" fill="#94371D"/>
+  <circle cx="164" cy="180" r="4" fill="#1C241E"/>
+  <ellipse cx="152" cy="206" rx="12" ry="8.5" fill="#7D301C"/>
+  <!-- Hooves -->
+  <rect x="212" y="386" width="23" height="9" rx="2" fill="#2A1D17"/>
+  <rect x="251" y="380" width="21" height="9" rx="2" fill="#2A1D17"/>
+  <rect x="373" y="380" width="21" height="9" rx="2" fill="#2A1D17"/>
+  <rect x="407" y="386" width="23" height="9" rx="2" fill="#2A1D17"/>
+</svg>
