@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Ilustrasi Sapi Pegon Qurban">
+  <defs>
+    <linearGradient id="bg-peg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F3ECE0"/>
+      <stop offset="68%" stop-color="#E7DEC9"/>
+      <stop offset="100%" stop-color="#C8D3BC"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg-peg)"/>
+  <rect y="330" width="640" height="150" fill="#416947"/>
+  <rect y="280" width="640" height="9" fill="#8B633C" opacity="0.45"/>
+  <rect y="308" width="640" height="9" fill="#8B633C" opacity="0.45"/>
+  <ellipse cx="330" cy="402" rx="180" ry="20" fill="#1C3522" opacity="0.4"/>
+  <!-- Legs -->
+  <path d="M408 268 L416 394 L438 394 L442 272 Z" fill="#4E2A1E"/>
+  <path d="M376 270 L382 386 L402 386 L406 272 Z" fill="#3B1F15"/>
+  <path d="M214 272 L208 394 L230 394 L238 274 Z" fill="#4E2A1E"/>
+  <path d="M252 274 L248 386 L268 386 L272 274 Z" fill="#3B1F15"/>
+  <!-- Tail -->
+  <path d="M464 190 Q492 242 482 334" fill="none" stroke="#3B1F15" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="482" cy="340" rx="7" ry="13" fill="#23120C"/>
+  <!-- Deep chestnut Pegon crossbreed body -->
+  <path d="M182 190 C192 138, 244 124, 286 124 C312 124, 320 140, 344 142 C398 144, 448 152, 468 186 C482 214, 474 274, 436 286 C380 296, 264 296, 210 282 C178 272, 170 226, 182 190 Z" fill="#5D3223"/>
+  <path d="M174 198 C174 236, 194 268, 216 270 C208 246, 204 220, 200 200 Z" fill="#472418"/>
+  <!-- Head & ears -->
+  <path d="M134 176 C144 148, 178 146, 202 166 C214 184, 208 220, 182 228 C154 234, 128 208, 134 176 Z" fill="#683827"/>
+  <path d="M188 168 C208 162, 224 176, 216 194 C200 196, 190 182, 188 168 Z" fill="#4A261A"/>
+  <circle cx="154" cy="178" r="4.2" fill="#1C241E"/>
+  <ellipse cx="142" cy="206" rx="13" ry="9" fill="#2F1912"/>
+  <!-- Hooves -->
+  <rect x="206" y="388" width="25" height="10" rx="2" fill="#231814"/>
+  <rect x="247" y="380" width="22" height="10" rx="2" fill="#231814"/>
+  <rect x="381" y="380" width="22" height="10" rx="2" fill="#231814"/>
+  <rect x="414" y="388" width="25" height="10" rx="2" fill="#231814"/>
+</svg>

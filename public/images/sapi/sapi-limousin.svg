@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Ilustrasi Sapi Limousin Qurban">
+  <defs>
+    <linearGradient id="bg-lim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F3ECE0"/>
+      <stop offset="68%" stop-color="#E7DEC9"/>
+      <stop offset="100%" stop-color="#C8D3BC"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg-lim)"/>
+  <rect y="330" width="640" height="150" fill="#416947"/>
+  <rect y="280" width="640" height="9" fill="#8B633C" opacity="0.45"/>
+  <rect y="308" width="640" height="9" fill="#8B633C" opacity="0.45"/>
+  <ellipse cx="330" cy="402" rx="185" ry="22" fill="#1C3522" opacity="0.4"/>
+  <!-- Legs -->
+  <path d="M412 268 L420 395 L442 395 L446 274 Z" fill="#7D3219"/>
+  <path d="M378 270 L386 388 L406 388 L408 274 Z" fill="#632612"/>
+  <path d="M214 274 L206 395 L228 395 L240 276 Z" fill="#8C3A1E"/>
+  <path d="M254 276 L252 388 L272 388 L278 274 Z" fill="#6E2B15"/>
+  <!-- Tail -->
+  <path d="M468 188 Q498 240 488 334" fill="none" stroke="#6E2B15" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="488" cy="340" rx="8" ry="14" fill="#3E190C"/>
+  <!-- Muscular Limousin body -->
+  <path d="M180 190 C192 142, 252 132, 314 136 C388 140, 448 146, 472 184 C486 212, 478 278, 440 290 C384 300, 260 300, 206 284 C176 274, 168 228, 180 190 Z" fill="#A14424"/>
+  <path d="M192 188 C214 166, 260 164, 284 194 C292 226, 270 270, 218 274 C188 266, 182 222, 192 188 Z" fill="#B8532E" opacity="0.68"/>
+  <!-- Head & muzzle -->
+  <path d="M132 178 C142 150, 178 148, 204 168 C216 186, 210 222, 182 230 C154 236, 126 210, 132 178 Z" fill="#AC4B28"/>
+  <path d="M148 156 C136 142, 124 146, 122 156" fill="none" stroke="#E5D8B8" stroke-width="7" stroke-linecap="round"/>
+  <path d="M190 170 C208 164, 226 178, 218 194 C202 196, 192 184, 190 170 Z" fill="#843419"/>
+  <rect x="204" y="180" width="12" height="15" rx="2" fill="#F59E0B" stroke="#78350F" stroke-width="1.5"/>
+  <circle cx="154" cy="180" r="4.5" fill="#1C241E"/>
+  <ellipse cx="140" cy="208" rx="14" ry="10" fill="#DCA990"/>
+  <!-- Hooves -->
+  <rect x="204" y="388" width="26" height="10" rx="3" fill="#2A1D17"/>
+  <rect x="250" y="382" width="24" height="10" rx="3" fill="#2A1D17"/>
+  <rect x="384" y="382" width="24" height="10" rx="3" fill="#2A1D17"/>
+  <rect x="418" y="388" width="26" height="10" rx="3" fill="#2A1D17"/>
+</svg>

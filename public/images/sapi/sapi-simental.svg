@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Ilustrasi Sapi Simental Qurban">
+  <defs>
+    <linearGradient id="bg-sim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F3ECE0"/>
+      <stop offset="68%" stop-color="#E6DEC8"/>
+      <stop offset="100%" stop-color="#C8D3BC"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg-sim)"/>
+  <rect y="330" width="640" height="150" fill="#416947"/>
+  <rect y="280" width="640" height="9" fill="#8B633C" opacity="0.45"/>
+  <rect y="308" width="640" height="9" fill="#8B633C" opacity="0.45"/>
+  <ellipse cx="330" cy="402" rx="185" ry="22" fill="#1C3522" opacity="0.4"/>
+  <!-- Legs (white lower stockings) -->
+  <path d="M412 268 L420 395 L442 395 L446 274 Z" fill="#B57536"/>
+  <path d="M416 335 L420 395 L442 395 L443 335 Z" fill="#F2EFE8"/>
+  <path d="M378 270 L386 388 L406 388 L408 274 Z" fill="#9A5F28"/>
+  <path d="M382 332 L386 388 L406 388 L406 332 Z" fill="#E3DED4"/>
+  <path d="M214 274 L206 395 L228 395 L240 276 Z" fill="#B57536"/>
+  <path d="M210 335 L206 395 L228 395 L233 335 Z" fill="#F2EFE8"/>
+  <path d="M254 276 L252 388 L272 388 L278 274 Z" fill="#9A5F28"/>
+  <path d="M253 332 L252 388 L272 388 L274 332 Z" fill="#E3DED4"/>
+  <!-- Tail -->
+  <path d="M468 188 Q498 240 488 334" fill="none" stroke="#9A5F28" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="488" cy="340" rx="8" ry="14" fill="#F2EFE8"/>
+  <!-- Body -->
+  <path d="M180 190 C192 142, 252 132, 314 136 C388 140, 448 146, 472 184 C486 212, 478 278, 440 290 C384 300, 260 300, 206 284 C176 274, 168 228, 180 190 Z" fill="#C27D38"/>
+  <!-- Distinctive white patches -->
+  <path d="M270 210 C300 205, 328 222, 324 252 C320 278, 286 286, 260 270 C248 245, 252 218, 270 210 Z" fill="#F4F1EA"/>
+  <path d="M352 146 C386 148, 420 162, 412 192 C394 205, 355 196, 344 172 Z" fill="#F4F1EA"/>
+  <!-- White Simmental Head -->
+  <path d="M132 178 C142 150, 178 148, 204 168 C216 186, 210 222, 182 230 C154 236, 126 210, 132 178 Z" fill="#F5F2EB"/>
+  <path d="M190 170 C208 164, 226 178, 218 194 C202 196, 192 184, 190 170 Z" fill="#B57536"/>
+  <circle cx="154" cy="180" r="9" fill="#B57536"/>
+  <circle cx="154" cy="180" r="4.2" fill="#1C241E"/>
+  <ellipse cx="140" cy="208" rx="14" ry="10" fill="#E9B8B0"/>
+  <!-- Hooves -->
+  <rect x="204" y="388" width="26" height="10" rx="3" fill="#463E38"/>
+  <rect x="250" y="382" width="24" height="10" rx="3" fill="#463E38"/>
+  <rect x="384" y="382" width="24" height="10" rx="3" fill="#463E38"/>
+  <rect x="418" y="388" width="26" height="10" rx="3" fill="#463E38"/>
+</svg>

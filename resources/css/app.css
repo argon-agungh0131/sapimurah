@@ -1,0 +1,171 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-display: 'Fraunces', Georgia, Cambria, serif;
+}
+
+:root {
+    --bg: #FAF7F0;
+    --surface: #FFFFFF;
+    --surface-alt: #F2ECE1;
+    --ink: #1C241E;
+    --ink-muted: #4B574E;
+    --brand: #163B2A;
+    --brand-hover: #21543D;
+    --brand-ink: #FAF7F0;
+    --accent: #B45309;
+    --accent-hover: #92400E;
+    --accent-ink: #FFFFFF;
+    --border: #D9D0C1;
+    --danger: #991B1B;
+    --danger-bg: #FEF2F2;
+    --danger-border: #FECACA;
+    --success: #14532D;
+    --success-bg: #ECFDF5;
+    --success-border: #A7F3D0;
+}
+
+html.dark {
+    --bg: #111813;
+    --surface: #19231C;
+    --surface-alt: #212E25;
+    --ink: #F4EFE6;
+    --ink-muted: #C4CEC6;
+    --brand: #21543D;
+    --brand-hover: #2B6B4E;
+    --brand-ink: #F4EFE6;
+    --accent: #F59E0B;
+    --accent-hover: #D97706;
+    --accent-ink: #111813;
+    --border: #314236;
+    --danger: #FCA5A5;
+    --danger-bg: #2D1618;
+    --danger-border: #7F1D1D;
+    --success: #86EFAC;
+    --success-bg: #12291B;
+    --success-border: #166534;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        background-color: var(--bg);
+        color: var(--ink);
+    }
+
+    body {
+        font-family: var(--font-sans);
+        background-color: var(--bg);
+        color: var(--ink);
+        overflow-x: clip;
+    }
+
+    h1, h2, .font-display {
+        font-family: var(--font-display);
+    }
+
+    a[href],
+    button:not(:disabled),
+    summary,
+    select:not(:disabled),
+    label[for],
+    input[type='checkbox']:not(:disabled),
+    input[type='radio']:not(:disabled),
+    input[type='range']:not(:disabled),
+    [role='button']:not([aria-disabled='true']),
+    [role='tab']:not([aria-disabled='true']) {
+        cursor: pointer;
+    }
+
+    button:disabled,
+    select:disabled,
+    input:disabled,
+    [aria-disabled='true'] {
+        cursor: not-allowed;
+        opacity: 0.6;
+    }
+
+    :focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 2px;
+    }
+}
+
+.tap-target {
+    min-height: 44px;
+    min-width: 44px;
+}
+
+.tabular-nums {
+    font-variant-numeric: tabular-nums;
+}
+
+.surface-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+}
+
+.surface-alt {
+    background-color: var(--surface-alt);
+    border: 1px solid var(--border);
+}
+
+.btn-primary {
+    background-color: var(--brand);
+    color: var(--brand-ink);
+    border: 1px solid transparent;
+    transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+    background-color: var(--brand-hover);
+}
+
+.btn-primary:active:not(:disabled) {
+    transform: translateY(1px);
+}
+
+.btn-accent {
+    background-color: var(--accent);
+    color: var(--accent-ink);
+    border: 1px solid transparent;
+    transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.btn-accent:hover:not(:disabled) {
+    background-color: var(--accent-hover);
+}
+
+.btn-accent:active:not(:disabled) {
+    transform: translateY(1px);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: var(--ink);
+    border: 1.5px solid var(--border);
+    transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+.btn-outline:hover:not(:disabled) {
+    border-color: var(--ink);
+    background-color: var(--surface-alt);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
